@@ -1,0 +1,14 @@
+#########################################
+# Sukka's Ruleset - Telegram ASN
+# Last Updated: 2026-12-17T15:29:00.481Z
+# Size: 0
+# License: AGPL 3.0
+# Homepage: https://ruleset.skk.moe
+# GitHub: https://github.com/SukkaW/Surge
+#
+# This file contains ASN owned/used by Telegram Messenger.
+# Note that unlike "ip/telegram" file which is based on officially released list by Telegram themselves. Use this file at your own risk.
+#
+# $content-hash-v1$:QqChHWuxO6tp-2qQAsFaoXA-xvafs78ZeS2OuydPd14$
+#########################################
+################## EOF ##################
