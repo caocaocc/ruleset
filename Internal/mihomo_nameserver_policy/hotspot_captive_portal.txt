@@ -1,0 +1,18 @@
+#########################################
+# Sukka's Ruleset - Local DNS Mapping for Mihomo NameServer Policy (HOTSPOT_CAPTIVE_PORTAL)
+# Last Updated: 2026-12-17T15:29:00.527Z
+# Size: 3
+# License: AGPL 3.0
+# Homepage: https://ruleset.skk.moe
+# GitHub: https://github.com/SukkaW/Surge
+#
+# This ruleset is only used for mihomo's nameserver-policy feature, which
+# is similar to the RULE-SET referenced by sukka_local_dns_mapping.sgmodule.
+# Do not use this file in your Rule section, all entries are included in non_ip/domestic.conf already.
+#
+# $content-hash-v1$:uDFTHV25YPjxKNZQkgcfk_u9xILhjRJ1GPvu8IsBkEg$
+#########################################
+DOMAIN,captive.apple.com
+DOMAIN-SUFFIX,securelogin.com.cn
+DOMAIN,hotspot.cslwifi.com
+################## EOF ##################
